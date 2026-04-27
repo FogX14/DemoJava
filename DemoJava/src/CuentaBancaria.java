@@ -10,7 +10,8 @@ public class CuentaBancaria {
         if(_saldo >= 0){
             this.saldo = _saldo;
         }else{
-            System.out.println("Saldo invalido");
+            System.out.println("Saldo invalido activo");
         }
     }
 }
+
